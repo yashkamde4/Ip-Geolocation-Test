@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="925d41c583051b901babc1d6feaad3cc" label="Demo Table 2" max_length="40" name="x_1795026_ip_geo_1_demo_table_2" type="collection"/>
+</database>
